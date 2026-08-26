@@ -7,7 +7,10 @@ import {
   Instagram, Laptop, Linkedin, Mail, MapPin, Menu, Moon, Palette,
   Phone, Rocket, Send, ShieldCheck, Sparkles, Trophy, UserRound, X,
   Zap, ExternalLink
-} from "lucide-react";import "./styles.css";
+} from "lucide-react";
+import "./styles.css";
+import jayanthPhoto from "./assets/jayanth.png.jpeg";
+
 
 
 const skills = [
@@ -234,7 +237,7 @@ function App() {
               <div className="avatar-ring">
                 <div className="avatar">
                   <img
-                    src="/src/assets/jayanth.png.jpeg"
+                    src={jayanthPhoto}
                     alt="Jayanth Kumar R."
                   />
                 </div>
